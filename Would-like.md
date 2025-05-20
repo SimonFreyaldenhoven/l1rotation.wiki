@@ -1,0 +1,1 @@
+- Ultimately sync the pkgdown website with the package repo rather than needing to update a the [fork](https://github.com/kobleary/l1rotation). Could probably get it working via [this comment](https://github.com/SimonFreyaldenhoven/l1rotation/pull/8#issuecomment-2863852537), but we could just keep an eye on whether a future version of pkgdown will have the functionality we need.
